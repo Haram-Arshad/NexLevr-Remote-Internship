@@ -8,24 +8,24 @@ NEXLEVR Remote Internship
 Beginner
 
 ## Objective
-Identify ten realistic scenarios where AI features in business applications fail and explain practical prevention strategies.
+Identify ten realistic AI failure scenarios in business applications and recommend practical prevention strategies.
 
-## Coverage
+## Risk Areas
 - Accuracy and reliability
 - Privacy and security
 - Fairness and bias
-- Customer experience
-- Data quality
+- Patient safety
+- Operational risks
 - Human oversight
 
 ## Deliverables
 
 | File | Description |
 |---|---|
-| [AI Failure Scenarios](ai-failure-scenarios.md) | Ten business AI failure scenarios and prevention ideas |
+| [AI Failure Scenarios](ai-failure-scenarios.md) | Ten scenarios, business impacts, and prevention strategies |
 | [Final Analysis](final-analysis.md) | Common risks, lessons, and recommendations |
 
 ## Conclusion
-This task explores practical risks associated with AI integration in business applications and highlights preventive measures for responsible AI deployment.
+This task explores the importance of responsible AI integration, reliable data, security safeguards, and human accountability.
 
 **Status:** Completed
