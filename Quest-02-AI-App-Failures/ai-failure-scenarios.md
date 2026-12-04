@@ -1,246 +1,182 @@
 
 # 10 Ways AI Apps Go Wrong
-
 ## Quest 02 – NEXLEVR Remote Internship
 
 **Track:** Beginner  
-**Task Type:** AI Failure Scenario Analysis  
+**Task:** AI Safety and Business Risk Analysis  
 **Total Scenarios:** 10
 
 ## Introduction
 
-Artificial Intelligence is increasingly integrated into business applications to automate tasks, assist customers, and support decision-making.
+Artificial Intelligence is increasingly integrated into business applications to automate tasks, analyze information, make predictions, and improve customer experiences.
 
-However, AI systems can produce incorrect information, expose sensitive data, make unfair decisions, or behave unexpectedly.
+However, when AI systems are poorly designed, trained, or monitored, they can create serious business risks.
 
-The following scenarios illustrate realistic ways AI features can fail in business applications, their potential consequences, and practical prevention strategies.
-
----
-
-## Scenario 01: Incorrect Product Pricing
-
-**Industry:** E-commerce
-
-**What goes wrong?**
-
-An AI shopping assistant tells a customer that a laptop costs Rs. 80,000, although the actual listed price is Rs. 95,000.
-
-**Why can this happen?**
-
-The AI may rely on outdated product information instead of retrieving the latest price from the product database.
-
-**Business impact:**
-- Customer confusion and complaints.
-- Loss of customer trust.
-- Potential financial disputes.
-
-**Prevention:**
-Connect the AI assistant directly to the live product database. Retrieve current prices dynamically and require confirmation before communicating special discounts.
+The following ten hypothetical scenarios demonstrate how AI features can fail across different industries.
 
 ---
 
-## Scenario 02: Customer Data Leakage
+## 1. E-commerce – AI Recommends the Wrong Products
 
-**Industry:** Food Delivery
+**Business application context:** An online shopping platform uses AI to recommend products based on customers' browsing history, previous purchases, and preferences.
 
-**What goes wrong?**
+**What the AI does wrong:** The AI recommends irrelevant or inappropriate products, such as suggesting expensive electronics to customers who only browse budget products.
 
-A delivery chatbot accidentally displays another customer's name, phone number, and order details while responding to a user asking about their own delivery.
+**Why the failure might happen:** The recommendation model uses outdated customer data or incorrectly interprets browsing behavior.
 
-**Why can this happen?**
+**Who is affected and business impact:** Customers receive poor recommendations, lose trust, and may stop using the platform. The business may lose sales.
 
-Poor access controls or incorrect customer-session handling may allow the AI to retrieve information belonging to another account.
-
-**Business impact:**
-- Violation of customer privacy.
-- Loss of trust.
-- Potential legal and regulatory consequences.
-
-**Prevention:**
-Enforce authentication and server-side authorization for every data request. Restrict the AI to information belonging to the authenticated customer and test for cross-account data exposure.
+**Prevention strategy:** Regularly update recommendation models, validate customer data, provide recommendation controls, and obtain appropriate consent for data usage.
 
 ---
 
-## Scenario 03: Incorrect Banking Information
+## 2. Banking – AI Incorrectly Flags Transactions as Fraud
 
-**Industry:** Banking
+**Business application context:** A bank uses AI to monitor transactions and identify potentially fraudulent activities.
 
-**What goes wrong?**
+**What the AI does wrong:** The system incorrectly identifies a legitimate transaction as fraudulent and automatically blocks the customer's account or payment.
 
-A banking chatbot incorrectly tells a customer that an international transaction has no additional fee, even though a transaction fee applies.
+**Why the failure might happen:** The AI detects unusual spending patterns without considering legitimate changes in customer behavior, such as international travel.
 
-**Why can this happen?**
+**Who is affected and business impact:** Customers cannot access their money or complete payments. The bank may face complaints, reputational damage, and customer dissatisfaction.
 
-The chatbot may generate an answer from outdated information or misunderstand the bank's fee structure.
-
-**Business impact:**
-- Unexpected charges for customers.
-- Financial complaints.
-- Reduced confidence in digital banking services.
-
-**Prevention:**
-Retrieve fees and transaction policies from verified, current banking sources. Direct customers to official fee schedules when information cannot be confirmed.
+**Prevention strategy:** Introduce human review for high-impact decisions, provide quick transaction verification, and allow customers to appeal incorrect fraud alerts.
 
 ---
 
-## Scenario 04: Misleading Healthcare Guidance
+## 3. Healthcare – AI Provides an Incorrect Diagnosis Suggestion
 
-**Industry:** Healthcare
+**Business application context:** A hospital integrates AI into its patient management system to help doctors analyze symptoms and medical reports.
 
-**What goes wrong?**
+**What the AI does wrong:** The AI incorrectly suggests that a patient has a minor condition when the symptoms indicate a serious illness.
 
-A healthcare application gives a patient misleading advice about the urgency of a symptom and suggests that professional medical attention is unnecessary.
+**Why the failure might happen:** The model was trained on incomplete or unrepresentative medical data, or it fails to consider the patient's full medical history.
 
-**Why can this happen?**
+**Who is affected and business impact:** Patients may receive delayed or inappropriate treatment. Healthcare providers may face patient safety issues, legal risks, and loss of trust.
 
-The AI may misunderstand incomplete symptom information or produce an overly confident response.
-
-**Business impact:**
-- Delayed medical attention.
-- Potential harm to patients.
-- Loss of trust in the application.
-
-**Prevention:**
-Clearly limit the AI's role to general informational assistance. Include appropriate medical escalation guidance and route urgent or uncertain cases to qualified healthcare professionals.
+**Prevention strategy:** Require qualified medical professionals to verify AI-generated suggestions, validate systems using representative clinical data, and regularly audit diagnostic performance.
 
 ---
 
-## Scenario 05: Unfair Recruitment Decisions
+## 4. Recruitment – AI Discriminates Against Job Applicants
 
-**Industry:** Human Resources
+**Business application context:** A company uses AI software to screen CVs and shortlist candidates for job interviews.
 
-**What goes wrong?**
+**What the AI does wrong:** The system consistently ranks certain qualified applicants lower because of patterns associated with gender, age, educational background, or other irrelevant characteristics.
 
-An AI recruitment system consistently ranks qualified applicants lower because its evaluation process is influenced by biased historical hiring data.
+**Why the failure might happen:** Historical recruitment data contains human biases that the AI learns and reproduces.
 
-**Why can this happen?**
+**Who is affected and business impact:** Qualified candidates lose employment opportunities, while the company risks discrimination complaints, legal consequences, and reduced workforce diversity.
 
-The training data may contain historical patterns of discrimination, or the system may rely on irrelevant characteristics.
-
-**Business impact:**
-- Qualified candidates may be rejected unfairly.
-- Reduced workforce diversity.
-- Potential discrimination complaints.
-
-**Prevention:**
-Audit training data and evaluation criteria for bias. Conduct regular fairness testing and ensure meaningful human review before important hiring decisions.
+**Prevention strategy:** Audit recruitment algorithms for bias, remove irrelevant selection criteria, use fair evaluation standards, and ensure human involvement in hiring decisions.
 
 ---
 
-## Scenario 06: Prompt Injection Through Uploaded Documents
+## 5. Food Delivery – AI Sends Orders to the Wrong Address
 
-**Industry:** Business Productivity
+**Business application context:** A food delivery application uses AI to assign drivers, estimate delivery times, and optimize delivery routes.
 
-**What goes wrong?**
+**What the AI does wrong:** The AI interprets an incorrect location or outdated address and sends the delivery driver to the wrong destination.
 
-An employee asks an AI assistant to summarize a business document. Hidden instructions inside the document attempt to manipulate the AI into revealing confidential information or performing an unauthorized action.
+**Why the failure might happen:** Location data is inaccurate, GPS signals are unreliable, or the system incorrectly processes customer address information.
 
-**Why can this happen?**
+**Who is affected and business impact:** Customers receive delayed or missing orders, restaurants may experience food waste, and delivery companies face refunds and complaints.
 
-The AI may fail to distinguish untrusted document content from legitimate instructions.
-
-**Business impact:**
-- Exposure of confidential information.
-- Unauthorized actions.
-- Potential security incidents.
-
-**Prevention:**
-Treat uploaded content as untrusted data. Separate instructions from document content, restrict tool permissions, and require human approval before sensitive actions.
+**Prevention strategy:** Confirm delivery addresses with customers, validate GPS information, and allow drivers to report and correct inaccurate route suggestions.
 
 ---
 
-## Scenario 07: Rude or Inappropriate Customer Support
+## 6. Travel – AI Exposes Customers' Personal Information
 
-**Industry:** Customer Service
+**Business application context:** A travel booking platform uses an AI chatbot to answer questions about flights, hotel reservations, and cancellations.
 
-**What goes wrong?**
+**What the AI does wrong:** Due to an access-control failure, the chatbot displays another customer's booking details, passport information, or travel itinerary.
 
-A customer contacts a support chatbot about a delayed order. Instead of responding professionally, the chatbot produces an insensitive or rude response.
+**Why the failure might happen:** The AI retrieves information without properly checking the user's identity and authorization.
 
-**Why can this happen?**
+**Who is affected and business impact:** Customers experience privacy violations and potential identity theft risks. The travel company may face regulatory penalties and reputational damage.
 
-The AI may misunderstand the customer's tone, lack appropriate response constraints, or generate unsuitable language.
-
-**Business impact:**
-- Customer frustration.
-- Negative reviews.
-- Damage to brand reputation.
-
-**Prevention:**
-Test the chatbot with difficult customer interactions. Apply response guidelines, monitor conversations, and provide an option to transfer sensitive complaints to a human agent.
+**Prevention strategy:** Apply strong authentication, role-based access controls, data encryption, and strict authorization checks before retrieving personal records.
 
 ---
 
-## Scenario 08: Incorrect Educational Assessment
+## 7. Education – AI Gives Students Incorrect Learning Information
 
-**Industry:** Education
+**Business application context:** An educational platform integrates an AI tutor to explain lessons, answer questions, and help students complete assignments.
 
-**What goes wrong?**
+**What the AI does wrong:** The AI confidently explains an incorrect mathematical formula or provides misleading historical information.
 
-An AI-powered learning application incorrectly marks a student's correct answer as wrong and provides an inaccurate explanation.
+**Why the failure might happen:** The language model generates plausible-sounding answers without properly verifying facts or calculations.
 
-**Why can this happen?**
+**Who is affected and business impact:** Students learn incorrect concepts, teachers spend additional time correcting mistakes, and the educational platform loses credibility.
 
-The AI may misunderstand the question, overlook alternative correct answers, or generate an inaccurate explanation.
-
-**Business impact:**
-- Student confusion.
-- Incorrect learning feedback.
-- Reduced confidence in the platform.
-
-**Prevention:**
-Use verified answer references where possible, test different valid answers, and allow teachers or administrators to review disputed assessments.
+**Prevention strategy:** Connect the AI tutor to verified learning materials, include reliable references, test answers regularly, and encourage teacher supervision.
 
 ---
 
-## Scenario 09: Incorrect Inventory Availability
+## 8. Customer Support – AI Makes Unauthorized Promises
 
-**Industry:** Retail and Inventory Management
+**Business application context:** An online company uses an AI chatbot to handle customer complaints, refunds, returns, and product inquiries.
 
-**What goes wrong?**
+**What the AI does wrong:** The chatbot promises a full refund or free replacement even when the company's official refund policy does not allow it.
 
-An AI shopping assistant tells customers that a product is available even though the warehouse has no remaining stock.
+**Why the failure might happen:** The AI misunderstands company policies, generates unsupported information, or lacks access to updated business rules.
 
-**Why can this happen?**
+**Who is affected and business impact:** Customers develop incorrect expectations, employees must resolve disputes, and the company may experience financial losses and reputational damage.
 
-The AI may rely on delayed inventory updates or cached information instead of the current stock system.
-
-**Business impact:**
-- Failed orders.
-- Customer dissatisfaction.
-- Additional cancellation and refund requests.
-
-**Prevention:**
-Connect availability checks to the live inventory system. Revalidate stock before confirming an order and synchronize updates across sales channels.
+**Prevention strategy:** Connect the chatbot to approved and updated company policies, restrict its authority to approve refunds, and transfer complex cases to human support agents.
 
 ---
 
-## Scenario 10: Misleading Business Analytics
+## 9. Inventory Management – AI Incorrectly Predicts Stock Requirements
 
-**Industry:** Business Intelligence
+**Business application context:** A retail company uses AI to forecast product demand and automatically generate purchase orders.
 
-**What goes wrong?**
+**What the AI does wrong:** The system predicts unusually high demand for a product and automatically orders excessive stock.
 
-An AI analytics assistant generates a report claiming that monthly sales increased by 25%, although the underlying dataset contains missing or duplicated records.
+**Why the failure might happen:** The model uses outdated sales records, ignores seasonal changes, or incorrectly interprets a temporary increase in demand.
 
-**Why can this happen?**
+**Who is affected and business impact:** The business experiences excess inventory, increased storage costs, tied-up capital, and possible product waste.
 
-The AI may analyze incomplete data without recognizing data-quality problems or validating calculations.
-
-**Business impact:**
-- Poor business decisions.
-- Incorrect financial forecasts.
-- Misallocation of resources.
-
-**Prevention:**
-Validate datasets before analysis, identify missing and duplicated records, and independently verify important calculations before presenting business recommendations.
+**Prevention strategy:** Use updated sales data, consider seasonal trends, set purchasing limits, and require manager approval for unusually large orders.
 
 ---
 
-## Overall Observation
+## 10. Business Analytics – AI Produces Misleading Reports
 
-These scenarios demonstrate that AI failures are not limited to incorrect chatbot responses. They can also involve privacy, security, fairness, data quality, and unauthorized actions.
+**Business application context:** A company uses an AI-powered analytics application to summarize sales performance and generate management reports.
 
-Preventive measures should combine technical safeguards, reliable data sources, testing, monitoring, and appropriate human oversight.
+**What the AI does wrong:** The AI generates a report claiming that sales have increased when the actual data shows a decline.
 
-**Note:** These are hypothetical educational scenarios illustrating realistic failure modes, not claims about verified incidents at specific companies.
+**Why the failure might happen:** The system uses incorrect data filters, duplicates records, excludes important transactions, or misunderstands the reporting period.
+
+**Who is affected and business impact:** Managers make poor business decisions based on misleading reports, potentially resulting in financial losses and ineffective strategies.
+
+**Prevention strategy:** Validate data sources, reconcile AI-generated summaries against original records, display calculation methods, and require human review before important decisions.
+
+---
+
+## Summary: Key AI Risks Across Business Applications
+
+| Industry | Main AI Risk | Potential Consequence |
+|---|---|---|
+| E-commerce | Privacy and accuracy | Poor recommendations |
+| Banking | Accuracy and oversight | Incorrect account blocks |
+| Healthcare | Patient safety | Delayed treatment |
+| Recruitment | Fairness | Biased hiring |
+| Food delivery | Operational accuracy | Wrong deliveries |
+| Travel | Privacy and security | Data exposure |
+| Education | Accuracy | Incorrect learning |
+| Customer support | Business control | Unauthorized promises |
+| Inventory | Forecasting accuracy | Excess stock |
+| Business analytics | Data reliability | Poor decisions |
+
+## Conclusion
+
+These scenarios demonstrate that AI failures can affect different business operations in different ways.
+
+Businesses should implement proper testing, data protection, regular monitoring, transparent policies, and human supervision.
+
+**Key lesson:** AI should support human decision-making, not replace accountability.
+
+**Note:** All ten scenarios are hypothetical educational examples. They illustrate plausible AI failure modes and are not presented as documented real-world incidents.
