@@ -1,24 +1,54 @@
 
-# Beginner Track
+# Beginner Track – NEXLEVR Remote Internship
 
-**NEXLEVR Remote Internship**
+<badge>Completed · 3/3 Quests</badge>
 
-This folder contains my completed tasks and documented proof of work for the Beginner Track.
+This folder contains my completed Beginner Track assignments, research, documentation, and proof of work for the NEXLEVR Remote Internship.
 
 ## Completed Quests
 
-| Quest | Title | Focus Area |
-|---|---|---|
-| Quest 01 | Try to Confuse a Chatbot | AI Chatbot Evaluation |
-| Quest 02 | 10 Ways AI Apps Go Wrong | AI Risks and Prevention |
-| Quest 03 | How AI Chatbots Are Tricked | Prompt Injection and Security |
+### Quest 01 – Try to Confuse a Chatbot
+**Focus:** AI Chatbot Evaluation
 
-## Learning Outcomes
+Explored chatbot responses through structured questions and documented observations, evaluation methodology, and findings.
 
-- Evaluating AI chatbot accuracy and reliability.
-- Identifying AI risks in business applications.
-- Understanding prompt injection vulnerabilities.
-- Exploring responsible AI and security practices.
+[View Quest 01](Quest-01-Chatbot-Testing/)
 
-**Track Status:** Completed  
-**Total Quests:** 3/3
+### Quest 02 – 10 Ways AI Apps Go Wrong
+**Focus:** AI Risks and Prevention
+
+Identified ten hypothetical AI failure scenarios across different business industries and explored their potential impacts and prevention strategies.
+
+[View Quest 02](Quest-02-AI-App-Failures/)
+
+### Quest 03 – How AI Chatbots Are Tricked
+**Focus:** Prompt Injection and AI Security
+
+Explored direct and indirect prompt injection, illustrated how chatbots can be manipulated, and examined practical security measures.
+
+[View Quest 03](Quest-03-Prompt-Injection/)
+
+## Key Learning Outcomes
+
+- Understanding AI chatbot accuracy and reliability.
+- Identifying potential AI failures in business applications.
+- Understanding privacy, security, and fairness risks.
+- Learning about direct and indirect prompt injection.
+- Exploring responsible AI practices and human oversight.
+
+## Track Summary
+
+| Detail | Status |
+|---|---|
+| Total Quests | 3 |
+| Completed Quests | 3 |
+| Track Status | Completed |
+| Total XP | 300 XP |
+
+## Conclusion
+
+The Beginner Track provided an opportunity to explore AI systems beyond their everyday use, understand their limitations, and recognize the importance of responsible and secure AI deployment.
+
+**Program:** NEXLEVR Remote Internship  
+**Track:** Beginner  
+**Status:** Completed
