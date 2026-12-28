@@ -14,7 +14,7 @@ This repository contains my task submissions, research, documentation, and pract
 
 Completed tasks covering AI chatbot evaluation, AI application risks, and prompt injection.
 
-[Explore Beginner Track](https://github.com/Haram-Arshad/NexLevr-Remote-Internship/blob/main/Beginner-Track)
+[Explore Beginner Track](https://github.com/Haram-Arshad/NexLevr-Remote-Internship/tree/main/Beginner-Track)
 
 ### 2. Intermediate Track
 
@@ -26,9 +26,30 @@ Completed tasks covering AI feature quality testing, building and hardening a sm
 
 ### 3. Advanced Track
 
-**Status:** Upcoming
+**Status:** Completed (2/2 Quests)
 
-Documentation and submissions will be added as I progress.
+Completed tasks covering a professional AI app review and a reusable 50-case AI test suite.
+
+[Explore Advanced Track](https://github.com/Haram-Arshad/NexLevr-Remote-Internship/tree/main/Advanced-Track)
+
+## Progress Summary
+
+| Track | Quests | Status |
+|---|---|---|
+| Beginner | 3/3 | Completed |
+| Intermediate | 3/3 | Completed |
+| Advanced | 2/2 | Completed |
+| **Total** | **8/8** | **Completed** |
+
+## Certificate of Completion
+
+I completed the NexLevr Internship as an **AI Application Security Intern**.
+
+![NexLevr Certificate of Completion](Certificate/Certificate-Haram-Arshad.png)
+
+- **Certificate ID:** NEX2601446
+- **Internship period:** December 1, 2026 to December 31, 2026
+- **Download:** [Certificate (PDF)](Certificate/Certificate-Haram-Arshad.pdf)
 
 ## Key Learning Areas
 
@@ -41,6 +62,8 @@ Documentation and submissions will be added as I progress.
 - AI App Development
 - AI Testing and Hardening
 - AI Risk Analysis and Data-Flow Mapping
+- AI Test Suites and Version Comparison
+- Professional AI App Review
 
 ## Repository Purpose
 
